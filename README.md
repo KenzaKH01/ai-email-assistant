@@ -58,7 +58,9 @@ La première fois, une fenêtre s'ouvre dans ton navigateur :
 
 ## ⚠️ Fichiers à ne jamais partager
 .env              ← ta clé Groq
+
 credentials.json  ← ta clé Gmail
+
 token.json        ← ton token Gmail
 
 Ces fichiers sont dans `.gitignore` — ils ne seront jamais sur GitHub.
