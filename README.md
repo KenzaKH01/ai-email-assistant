@@ -19,4 +19,3 @@ Un système intelligent qui analyse un email et lance automatiquement
 
 ---
 
-## 🏗️ Architecture
